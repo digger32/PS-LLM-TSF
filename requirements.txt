@@ -1,0 +1,26 @@
+# PS-LLM — Python dependencies (pinned to the environment used for the paper)
+# Python 3.12, single NVIDIA A100 (40 GB), CUDA 12.4.
+#
+# Install PyTorch matching your CUDA build, e.g.:
+#   pip install torch==2.6.0+cu124 torchvision==0.21.0+cu124 torchaudio==2.6.0+cu124 \
+#       --index-url https://download.pytorch.org/whl/cu124
+# then:
+#   pip install -r requirements.txt
+
+torch==2.6.0
+transformers==5.9.0
+tokenizers==0.22.2
+accelerate==1.13.0
+datasets==4.8.5
+huggingface_hub==1.17.0
+safetensors==0.7.0
+sentencepiece==0.2.1
+peft==0.19.1
+numpy==1.26.4
+pandas==3.0.3
+scipy==1.17.1
+scikit-learn==1.8.0
+matplotlib==3.10.9
+tqdm==4.67.3
+PyYAML==6.0.3
+protobuf==7.35.0
